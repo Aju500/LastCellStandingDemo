@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dxkp1sx51u6yn"]
+
+[ext_resource type="Script" uid="uid://mhmspywbm2et" path="res://scripts/virus.gd" id="1_virus"]
+
+[node name="Virus" type="Node2D"]
+script = ExtResource("1_virus")

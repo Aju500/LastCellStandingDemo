@@ -1,0 +1,47 @@
+[gd_scene load_steps=12 format=3 uid="uid://tr8ij6d0vu7e"]
+
+[ext_resource type="Script" uid="uid://dcsg4crqqpabn" path="res://scripts/game.gd" id="1_game"]
+[ext_resource type="PackedScene" path="res://scenes/background.tscn" id="2_bg"]
+[ext_resource type="Script" uid="uid://bpvqeiuhbinrk" path="res://scripts/arena.gd" id="3_arena"]
+[ext_resource type="PackedScene" uid="uid://dp50fd0my01jj" path="res://scenes/vision.tscn" id="4_vision"]
+[ext_resource type="PackedScene" uid="uid://td14n7wg8qls" path="res://scenes/hud.tscn" id="5_hud"]
+[ext_resource type="PackedScene" path="res://scenes/evolution_menu.tscn" id="6_menu"]
+[ext_resource type="PackedScene" uid="uid://dmc3jf3bmr1ly" path="res://scenes/upgrade_screen.tscn" id="7_up"]
+[ext_resource type="PackedScene" uid="uid://dtli5i8vcxmdi" path="res://scenes/game_over.tscn" id="8_over"]
+[ext_resource type="PackedScene" path="res://scenes/debug_overlay.tscn" id="9_dbg"]
+[ext_resource type="PackedScene" uid="uid://cl1o877ik5sry" path="res://scenes/fade.tscn" id="10_fade"]
+[ext_resource type="PackedScene" path="res://scenes/pause_screen.tscn" id="11_pause"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_game")
+
+[node name="Background" parent="." instance=ExtResource("2_bg")]
+
+[node name="World" type="Node2D" parent="."]
+
+[node name="Arena" type="Node2D" parent="World"]
+script = ExtResource("3_arena")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+
+[node name="Vision" parent="." instance=ExtResource("4_vision")]
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 100
+
+[node name="HUD" parent="UI" instance=ExtResource("5_hud")]
+
+[node name="Menu" parent="UI" instance=ExtResource("6_menu")]
+layout_mode = 3
+
+[node name="Upgrade" parent="UI" instance=ExtResource("7_up")]
+
+[node name="GameOver" parent="UI" instance=ExtResource("8_over")]
+
+[node name="Pause" parent="UI" instance=ExtResource("11_pause")]
+layout_mode = 3
+
+[node name="Debug" parent="UI" instance=ExtResource("9_dbg")]
+layout_mode = 3
+
+[node name="Fade" parent="UI" instance=ExtResource("10_fade")]

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bc6dqt3ussgdc"]
+
+[ext_resource type="Script" uid="uid://cmxokp7fvjm02" path="res://scripts/chemical.gd" id="1_chem"]
+
+[node name="Chemical" type="Node2D"]
+script = ExtResource("1_chem")

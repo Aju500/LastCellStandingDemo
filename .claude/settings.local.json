@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"C:\\\\Ajay\\\\Godot\\\\Godot_v4.4-stable_win64_console.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1 | Select-Object -Last 40)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --quit-after 400 -- autostart 2>&1 | Select-Object -First 60)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --quit-after 3000 -- autostart 2>&1 | Select-Object -First 60)",
+      "PowerShell(Stop-Process -Name \"Godot\" -Force -ErrorAction SilentlyContinue)",
+      "PowerShell(\"killed\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_shot.tscn 2>&1 | Select-Object -First 50)",
+      "PowerShell(Stop-Process -Name \"Godot\" -Force -ErrorAction SilentlyContinue; & \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_shot.tscn 2>&1 | Select-Object -First 50)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_shot.tscn 2>&1 | Select-Object -First 40)",
+      "PowerShell(Remove-Item \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\\\\scripts\\\\_shot.gd.uid\" -Force; & \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --quit-after 60 2>&1 | Select-Object -First 20)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -First 60)",
+      "PowerShell(Stop-Process -Name \"Godot\" -Force -ErrorAction SilentlyContinue; & \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1 | Select-String -Pattern \"Parse Error|Failed to load|Could not find\" | Select-Object -First 20; \"--- import pass done ---\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1 | Select-String -Pattern \"Parse Error|Failed to load|Could not find\" | Select-Object -First 20; \"--- class cache rebuilt ---\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1 | Select-String -Pattern \"Parse Error|Failed to load|Could not find\" | Select-Object -First 20; \"--- rebuilt ---\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -First 30)",
+      "mcp__visualize__read_me",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --quit-after 90 2>&1 | Select-Object -First 20; \"--- clean boot ---\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -First 40)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1 | Select-String -Pattern \"Parse Error|Failed to load|Could not find|SCRIPT ERROR\" | Select-Object -First 25; \"--- rebuilt ---\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -First 50)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -First 40)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1 | Select-String -Pattern \"Parse Error|Failed to load|Could not find|SCRIPT ERROR|error\" | Select-Object -First 25; \"--- rebuilt ---\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -Last 8)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -First 45)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -First 20)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --headless --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" --editor --quit 2>&1 | Select-String -Pattern \"Parse Error|Failed to load|Could not find|SCRIPT ERROR\" | Select-Object -First 20; \"--- rebuilt ---\")",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -Last 25)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -Last 12)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -Last 14)",
+      "PowerShell(& \"$env:USERPROFILE\\\\OneDrive\\\\Desktop\\\\Godot.exe\" --path \"C:\\\\Ajay\\\\Godot\\\\LastCellStanding\\\\lastcellstandingdemo\" res://scenes/_smoke.tscn 2>&1 | Select-Object -Last 8)"
+    ]
+  }
+}

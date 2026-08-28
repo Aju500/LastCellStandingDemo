@@ -1,0 +1,67 @@
+[gd_scene load_steps=4 format=3 uid="uid://dtli5i8vcxmdi"]
+
+[ext_resource type="Script" uid="uid://bb38jsgqc66u5" path="res://scripts/game_over_screen.gd" id="1_over"]
+[ext_resource type="Theme" uid="uid://cyotlw4g0unoj" path="res://themes/blob_ui.tres" id="2_theme"]
+[ext_resource type="Script" uid="uid://d0y7op2fuebtr" path="res://scripts/dna_icon.gd" id="3_dna"]
+
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_over")
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Box" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+theme_override_constants/separation = 22
+
+[node name="Title" type="Label" parent="Center/Box"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "ABSORBED"
+horizontal_alignment = 1
+
+[node name="Banked" type="HBoxContainer" parent="Center/Box"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 20
+
+[node name="Icon" type="Control" parent="Center/Box/Banked"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+script = ExtResource("3_dna")
+
+[node name="Amount" type="Label" parent="Center/Box/Banked"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "0"
+
+[node name="Buttons" type="HBoxContainer" parent="Center/Box"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 16
+
+[node name="AgainButton" type="Button" parent="Center/Box/Buttons"]
+custom_minimum_size = Vector2(210, 68)
+layout_mode = 2
+text = "AGAIN"
+
+[node name="MenuButton" type="Button" parent="Center/Box/Buttons"]
+custom_minimum_size = Vector2(210, 68)
+layout_mode = 2
+text = "EVOLVE"

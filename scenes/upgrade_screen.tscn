@@ -1,0 +1,49 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmc3jf3bmr1ly"]
+
+[ext_resource type="Script" uid="uid://58djcbeun7px" path="res://scripts/upgrade_screen.gd" id="1_up"]
+[ext_resource type="Theme" uid="uid://cyotlw4g0unoj" path="res://themes/blob_ui.tres" id="2_theme"]
+
+[node name="UpgradeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_up")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.04, 0.06, 0.1, 0.45)
+
+[node name="Heading" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 92.0
+offset_bottom = 128.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0.96, 0.97, 1, 0.92)
+theme_override_font_sizes/font_size = 26
+text = "ADAPT"
+horizontal_alignment = 1
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Cards" type="HBoxContainer" parent="Center"]
+layout_mode = 2
+theme_override_constants/separation = 24

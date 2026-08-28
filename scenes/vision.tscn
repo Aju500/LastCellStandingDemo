@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://dp50fd0my01jj"]
+
+[ext_resource type="Script" uid="uid://bwn6v58rmcwf2" path="res://scripts/vision_overlay.gd" id="1_vision"]
+[ext_resource type="Shader" uid="uid://ol5mcg1c3ui6" path="res://shaders/vision.gdshader" id="2_shader"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vision"]
+shader = ExtResource("2_shader")
+shader_parameter/focus = Vector2(0.5, 0.5)
+shader_parameter/inner = 0.35
+shader_parameter/outer = 0.58
+shader_parameter/aspect = 1.777
+shader_parameter/fog = Color(0.72, 0.85, 0.93, 1)
+
+[node name="Vision" type="CanvasLayer"]
+layer = 50
+script = ExtResource("1_vision")
+
+[node name="Rect" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_vision")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
